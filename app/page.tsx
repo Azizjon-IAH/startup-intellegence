@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUpRight, Gamepad2, Instagram, Layers3, LockKeyhole, Map
 import Script from "next/script";
 import { listPublicProjects } from "@/lib/project-store";
 import { ProjectInterestForm } from "@/app/project-interest-form";
+import { ProjectImageCarousel } from "@/app/project-image-carousel";
 import type { Project } from "@/lib/projects";
 
 export const dynamic = "force-dynamic";
@@ -96,7 +97,9 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="project-card">
       <div className="project-visual">
-        {project.imageUrls[0] ? (
+        {project.id === "flosser" ? (
+          <ProjectImageCarousel />
+        ) : project.imageUrls[0] ? (
           <Image
             src={project.imageUrls[0]}
             alt={`${project.name} project`}

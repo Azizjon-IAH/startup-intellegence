@@ -91,7 +91,20 @@ h1, h2, h3, p { margin-top: 0; }
 .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .project-card { overflow: hidden; border: 1px solid #e5e9e3; background: white; }
 .project-visual { position: relative; min-height: 260px; overflow: hidden; background: #edf1e9; }
-.project-image { object-fit: cover; }
+.project-image { object-fit: contain; }
+.project-gallery { position: absolute; inset: 0; overflow: hidden; background: #f3f5f2; }
+.project-concept-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #819087; background: radial-gradient(ellipse at 48% 45%, #e6eddd 0, #e6eddd 16%, transparent 16.4%), linear-gradient(135deg,#edf2e8,#e4ebe4); }
+.project-concept-placeholder svg { color: #5d7967; }
+.project-concept-placeholder span { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
+.project-gallery-controls { position: absolute; inset: auto 13px 13px; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
+.project-gallery-arrow { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid rgba(60,79,68,.15); border-radius: 50%; color: #345747; background: rgba(251,252,247,.91); pointer-events: auto; transition: background .18s ease, transform .18s ease; }
+.project-gallery-arrow:hover { background: white; transform: scale(1.05); }
+.project-gallery-pagination { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 20px; color: #345747; background: rgba(251,252,247,.91); }
+.project-gallery-count { font-size: 8px; font-weight: 700; letter-spacing: .08em; }
+.project-gallery-dots { display: flex; align-items: center; gap: 5px; }
+.project-gallery-dot { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 50%; background: #bac5bc; pointer-events: auto; }
+.project-gallery-dot.is-active { background: #345747; }
+.project-gallery-arrow:focus-visible, .project-gallery-dot:focus-visible { outline: 2px solid #345747; outline-offset: 3px; }
 .project-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #819087; background: radial-gradient(ellipse at 48% 45%, #e6eddd 0, #e6eddd 16%, transparent 16.4%), linear-gradient(135deg,#edf2e8,#e4ebe4); }
 .project-placeholder svg { color: #5d7967; }
 .project-placeholder span { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
