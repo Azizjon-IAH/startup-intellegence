@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Gamepad2, Instagram, Layers3, LockKeyhole, MapPin, Radio, Sparkles } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Facebook, Gamepad2, Instagram, Layers3, LockKeyhole, MapPin, Radio, Sparkles, Youtube } from "lucide-react";
 import Script from "next/script";
 import { listPublicProjects } from "@/lib/project-store";
 import { ProjectInterestForm } from "@/app/project-interest-form";
@@ -262,15 +262,15 @@ export default async function Home() {
               <a className="social-card" href="https://x.com/aziz_build" target="_blank" rel="noopener noreferrer">
                 <span className="social-symbol">𝕏</span><span><b>X</b><small>@aziz_build</small></span><ArrowUpRight size={18} />
               </a>
-              <a className="social-card" href="https://www.instagram.com/infinity_axis_holding/" target="_blank" rel="noopener noreferrer">
-                <Instagram size={21} /><span><b>Instagram</b><small>@infinity_axis_holding</small></span><ArrowUpRight size={18} />
-              </a>
               <a className="social-card" href="https://www.instagram.com/infinity_axis_holdings/" target="_blank" rel="noopener noreferrer">
                 <Instagram size={21} /><span><b>Instagram</b><small>@infinity_axis_holdings</small></span><ArrowUpRight size={18} />
               </a>
-              <div className="social-card social-disabled" aria-label="YouTube channel link coming soon">
-                <span className="youtube-mark">▶</span><span><b>YouTube</b><small>Channel link coming soon</small></span><span className="coming-soon">SOON</span>
-              </div>
+              <a className="social-card" href="https://www.facebook.com/InfinityAxisHolding" target="_blank" rel="noopener noreferrer">
+                <Facebook size={21} /><span><b>Facebook</b><small>InfinityAxisHolding</small></span><ArrowUpRight size={18} />
+              </a>
+              <a className="social-card" href="https://www.youtube.com/@InfinityAxisHoldings" target="_blank" rel="noopener noreferrer">
+                <Youtube className="youtube-mark" size={21} /><span><b>YouTube</b><small>@InfinityAxisHoldings</small></span><ArrowUpRight size={18} />
+              </a>
             </div>
           </div>
         </section>

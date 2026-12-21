@@ -147,8 +147,6 @@ h1, h2, h3, p { margin-top: 0; }
 .social-card small { overflow: hidden; margin-top: 5px; color: #829087; font-size: 8px; text-overflow: ellipsis; }
 .social-card > svg:last-child { width: 15px; margin-left: auto; color: #87958a; }
 .social-card:hover:not(.social-disabled) { border-color: #aabbaa; background: #fbfcf8; }
-.social-disabled { cursor: default; opacity: .72; }
-.coming-soon { margin-left: auto; color: #87958a; font-size: 7px; font-weight: 800; letter-spacing: .1em; }
 .site-footer { padding: 24px 0; border-top: 1px solid #e2e7e0; background: #f9faf7; }
 .footer-inner { display: flex; align-items: center; gap: 22px; color: #839087; font-size: 9px; }
 .footer-inner > a:not(.brand) { display: inline-flex; align-items: center; gap: 5px; margin-left: auto; color: #587261; font-weight: 700; }
