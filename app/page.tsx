@@ -4,6 +4,7 @@ import Script from "next/script";
 import { listPublicProjects } from "@/lib/project-store";
 import { ProjectInterestForm } from "@/app/project-interest-form";
 import { ProjectImageCarousel } from "@/app/project-image-carousel";
+import { ThemeSwitcher } from "@/app/theme-switcher";
 import type { Project } from "@/lib/projects";
 
 export const dynamic = "force-dynamic";
@@ -164,7 +165,10 @@ export default async function Home() {
             <a href="#projects">Projects</a>
             <a href="#connect">Connect</a>
           </nav>
-          <a className="header-cta" href="#projects">Explore projects <ArrowUpRight size={15} /></a>
+          <div className="header-actions">
+            <ThemeSwitcher />
+            <a className="header-cta" href="#projects">Explore projects <ArrowUpRight size={15} /></a>
+          </div>
         </div>
       </header>
 

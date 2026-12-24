@@ -48,14 +48,25 @@ export async function listPublicProjects(): Promise<Project[]> {
   const supabase = createAdminSupabaseClient();
   if (!supabase) return demoProjects.filter((project) => project.published);
 
-  const { data, error } = await supabase
-    .from("projects")
-    .select("*")
-    .eq("published", true)
-    .order("sort_order", { ascending: true });
+  try {
+    const { data, error } = await supabase
+      .from("projects")
+      .select("*")
+      .eq("published", true)
+      .order("sort_order", { ascending: true });
 
-  if (error) throw new Error(`Could not load projects: ${error.message}`);
-  return (data as ProjectRow[]).map(fromProjectRow);
+    if (error) {
+      console.warn("Public project database unavailable:", error.message);
+      return demoProjects.filter((project) => project.published);
+    }
+    return (data as ProjectRow[]).map(fromProjectRow);
+  } catch (error) {
+    console.warn(
+      "Public project database connection failed:",
+      error instanceof Error ? error.message : "Unknown error",
+    );
+    return demoProjects.filter((project) => project.published);
+  }
 }
 
 export async function listAllProjects(): Promise<Project[]> {
